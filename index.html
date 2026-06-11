@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Список завдань</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <main class="app">
+        <h1>Список завдань</h1>
+
+        <div class="task-form">
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Введіть завдання з баз даних"
+                autocomplete="off"
+            >
+            <button type="button" id="addTask">Додати</button>
+        </div>
+
+        <p id="message" class="message" aria-live="polite"></p>
+
+        <ul id="taskList" class="task-list"></ul>
+
+        <button type="button" id="clearList" class="clear-button">Очистити список</button>
+    </main>
+</body>
+</html>

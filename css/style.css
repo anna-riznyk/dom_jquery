@@ -1,0 +1,154 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  color: #202124;
+  background: #eef2f6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.app {
+  width: 100%;
+  max-width: 640px;
+  background: #ffffff;
+  border: 1px solid #d8dee7;
+  border-radius: 8px;
+  padding: 28px;
+  box-shadow: 0 12px 30px rgba(35, 47, 62, 0.12);
+}
+
+h1 {
+  margin: 0 0 24px;
+  font-size: 28px;
+  line-height: 1.2;
+  text-align: center;
+}
+
+.task-form {
+  display: flex;
+  gap: 24px;
+}
+
+#taskInput {
+  flex: 1;
+  min-width: 0;
+  border: 1px solid #b8c2d1;
+  border-radius: 6px;
+  padding: 12px 14px;
+  font-size: 16px;
+}
+
+#taskInput:focus {
+  outline: 3px solid rgba(0, 95, 184, 0.18);
+  border-color: #005fb8;
+}
+
+button {
+  border: 0;
+  border-radius: 6px;
+  padding: 12px 16px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+button:hover {
+  transform: translateY(-1px);
+}
+
+#addTask {
+  min-width: 133px;
+  color: #ffffff;
+  background: #005fb8;
+}
+
+#addTask:hover {
+  background: #004d95;
+}
+
+.message {
+  min-height: 20px;
+  margin: 2px 0 6px;
+  display: flex;
+  align-items: center;
+  color: #b3261e;
+  font-size: 14px;
+}
+
+.task-list {
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  list-style: none;
+}
+
+.task-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 14px;
+  border: 1px solid #d8dee7;
+  border-radius: 6px;
+  background: #f8fafc;
+}
+
+.task-list li:last-of-type {
+  margin-bottom: 28px;
+}
+
+.task-text {
+  overflow-wrap: anywhere;
+}
+
+.deleteTask {
+  flex: 0 0 auto;
+  color: #ffffff;
+  background: #b3261e;
+}
+
+.deleteTask:hover {
+  background: #8c1d18;
+}
+
+.clear-button {
+  width: 100%;
+  color: #202124;
+  border: 1px solid #202124;
+  background: #ffffff;
+}
+
+.clear-button:hover {
+  background: #f4f4f4;
+}
+
+@media (max-width: 520px) {
+  .app {
+    padding: 22px;
+  }
+
+  .task-form {
+    flex-direction: column;
+  }
+
+  button {
+    width: 100%;
+  }
+
+  .task-list li {
+    align-items: stretch;
+    flex-direction: column;
+  }
+}
